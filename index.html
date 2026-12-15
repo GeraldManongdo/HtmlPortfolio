@@ -1,263 +1,488 @@
-<!DOCTYPE html>
-<html lang="en" data-bs-theme="auto">
+<!doctype html>
+<html lang="en" data-bs-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Confractus; | Home</title>
+    <title>Confratus | IT Solutions &amp; Custom Systems</title>
+    <meta
+      name="description"
+      content="Confratus is an independent IT solutions studio building practical web systems, management applications, and digital tools for businesses."
+    />
+    <meta
+      name="keywords"
+      content="Confratus, IT solutions, custom system development, web applications, business systems, PHP, MySQL"
+    />
+    <meta name="author" content="Confratus IT Solutions" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Confratus | IT Solutions & Custom Systems"
+    />
+    <meta
+      property="og:description"
+      content="Practical web systems and applications, designed and developed by Confratus IT Solutions."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Confratus | IT Solutions & Custom Systems"
+    />
+    <meta
+      name="twitter:description"
+      content="Practical web systems and applications, designed and developed by Confratus IT Solutions."
+    />
+    <link rel="icon" type="image/png" href="assets/favicon/logo.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <script>try { document.documentElement.setAttribute('data-bs-theme', localStorage.getItem('confratus-theme') === 'dark' ? 'dark' : 'light'); } catch (_) {}</script>
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
       rel="stylesheet"
-      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
-      crossorigin="anonymous"
     />
     <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
     />
-
-    <link rel="stylesheet" href="style.css" />
+    <link href="assets/css/style.css" rel="stylesheet" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Confratus IT Solutions",
+        "description": "Independent IT solutions studio designing and building practical web systems and applications.",
+        "brand": "Confratus"
+      }
+    </script>
   </head>
-  <body>
-    <section class="container d-flex flex-column min-vh-100 mt-5">
-      <div class="row g-4">
-        <!-- First Column -->
-        <article class="col-md-4 col-lg-3">
-          <div
-            class="p-3 bg-body-tertiary border rounded row flex-md-column flex-row"
-          >
-            <div class="col p-3">
-              <img
-                src="images/Me.jpg"
-                class="img-fluid rounded"
-                alt="..."
-                style="min-width: 200px"
-              />
+  <body class="home-page">
+    <a
+      class="visually-hidden-focusable position-absolute p-2 bg-body"
+      href="#main"
+      >Skip to content</a
+    >
+
+    <header
+      class="topbar d-lg-none d-flex align-items-center justify-content-between px-3"
+    >
+      <a class="brand" href="#home" aria-label="Confratus, home"
+        ><img class="brand-wordmark" src="assets/favicon/confractus-transparent.png" alt="Confratus IT Solutions" width="180" height="40" /></a
+      >
+      <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+    </header>
+
+    <aside class="sidebar d-none d-lg-flex flex-column py-3">
+      <a class="sidebar-brand mb-4" href="#home" aria-label="Confratus, home"
+        ><img class="brand-mark" src="assets/favicon/logo.png" alt="Confratus symbol" width="40" height="40"
+      /></a>
+      <nav aria-label="Primary" class="d-flex flex-column gap-2">
+        <a class="icon-btn" data-nav="home" href="#home" aria-label="Home"
+          ><i class="bi bi-house"></i><span>Home</span
+        ></a>
+        <a
+          class="icon-btn"
+          data-nav="services"
+          href="#services"
+          aria-label="Services"
+          ><i class="bi bi-window"></i><span>Services</span
+        ></a>
+        <a
+          class="icon-btn"
+          data-nav="projects"
+          href="#projects"
+          aria-label="Work"
+          ><i class="bi bi-grid"></i><span>Work</span
+        ></a>
+        <a class="icon-btn" data-nav="about" href="#about" aria-label="About"
+          ><i class="bi bi-person"></i><span>About</span
+        ></a>
+        <a class="icon-btn" data-nav="approach" href="#approach" aria-label="Approach"><i class="bi bi-diagram-3"></i><span>Approach</span></a>
+        <a
+          class="icon-btn"
+          data-nav="contact"
+          href="#contact"
+          aria-label="Contact"
+          ><i class="bi bi-chat-square-text"></i><span>Contact</span
+        ></a>
+      </nav>
+      <div class="mt-auto d-flex flex-column gap-2">
+        <a class="icon-btn js-mailto" href="#" aria-label="Email me"
+          ><i class="bi bi-envelope"></i><span>Email me</span
+        ></a>
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode"><i class="bi bi-moon-stars" aria-hidden="true"></i></button>
+      </div>
+    </aside>
+
+    <nav class="bottom-nav d-lg-none" aria-label="Primary mobile">
+      <a data-nav="home" href="#home" aria-label="Home"
+        ><i class="bi bi-house"></i
+      ></a>
+      <a data-nav="services" href="#services" aria-label="Services"
+        ><i class="bi bi-window"></i
+      ></a>
+      <a data-nav="projects" href="#projects" aria-label="Work"
+        ><i class="bi bi-grid"></i
+      ></a>
+      <a data-nav="about" href="#about" aria-label="About"
+        ><i class="bi bi-person"></i
+      ></a>
+      <a data-nav="approach" href="#approach" aria-label="Approach"
+        ><i class="bi bi-diagram-3"></i
+      ></a>
+      <a data-nav="contact" href="#contact" aria-label="Contact"
+        ><i class="bi bi-chat-square-text"></i
+      ></a>
+    </nav>
+
+    <main id="main" class="content">
+      <div class="wrap">
+        <section id="home" class="section hero" aria-labelledby="hero-title" data-aos="fade-up">
+          <div class="hero-inner">
+            <p class="eyebrow">
+              <span id="availability"
+                ><span class="dot"></span><span></span
+              ></span>
+              <span class="hero-studio-name">Confratus IT Solutions</span>
+            </p>
+            <h1 id="hero-title">
+              Ideas into systems.<br /><em>Built to work.</em>
+            </h1>
+            <p class="hero-intro">
+              We turn real business needs into practical systems—from the first workflow to a polished, working product.
+            </p>
+            <div class="hero-actions">
+              <a href="#projects" class="button button-dark"
+                >Explore selected work
+                <i class="bi bi-arrow-down-right" aria-hidden="true"></i
+              ></a>
+              <a href="#contact" class="button button-light">Discuss your project <i class="bi bi-chat-dots" aria-hidden="true"></i></a>
             </div>
+            <div class="hero-socials" aria-label="Social profiles">
+              <span>Find me on</span>
+              <a
+                class="js-facebook"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="Facebook profile"
+                hidden
+                >Facebook</a
+              >
+              <a
+                class="js-linkedin"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="LinkedIn profile"
+                hidden
+                >LinkedIn</a
+              >
+              <a
+                class="js-github"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                aria-label="GitHub profile"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </section>
 
-            <div class="col p-3">
-              <div class="text-sm-center text-md-start text-lg-center">
-                <p class="fw-bold fs-5 m-1">Gerald P. Manongdo</p>
-                <span class="badge bg-primary text-center rounded-pill mr-2">
-                  Web Developer
-                </span>
-                <span class="badge bg-primary text-center rounded-pill mr-2">
-                  SEO Specialist
-                </span>
+        <div class="skills" aria-label="Technologies and tools I use">
+            <div class="skills-marquee skills-marquee-forward"><div class="skills-track">
+              <div class="skills-group"><span><i class="bi bi-filetype-html"></i> HTML5</span><span><i class="bi bi-filetype-css"></i> CSS3</span><span><i class="bi bi-filetype-js"></i> JavaScript</span><span><i class="bi bi-bootstrap"></i> Bootstrap</span><span><i class="bi bi-filetype-php"></i> PHP</span><span><i class="bi bi-database"></i> MySQL</span><span><i class="bi bi-git"></i> Git &amp; GitHub</span><span><i class="bi bi-wordpress"></i> WordPress</span></div>
+              <div class="skills-group" aria-hidden="true"><span><i class="bi bi-filetype-html"></i> HTML5</span><span><i class="bi bi-filetype-css"></i> CSS3</span><span><i class="bi bi-filetype-js"></i> JavaScript</span><span><i class="bi bi-bootstrap"></i> Bootstrap</span><span><i class="bi bi-filetype-php"></i> PHP</span><span><i class="bi bi-database"></i> MySQL</span><span><i class="bi bi-git"></i> Git &amp; GitHub</span><span><i class="bi bi-wordpress"></i> WordPress</span></div>
+            </div></div>
+            <div class="skills-marquee skills-marquee-reverse"><div class="skills-track">
+              <div class="skills-group"><span><i class="bi bi-cpu"></i> IoT</span><span><i class="bi bi-upc-scan"></i> RFID</span><span><i class="bi bi-code-slash"></i> REST APIs</span><span><i class="bi bi-filetype-py"></i> Python</span><span><i class="bi bi-terminal"></i> VS Code</span><span><i class="bi bi-window"></i> Responsive design</span><span><i class="bi bi-git"></i> XAMPP</span></div>
+              <div class="skills-group" aria-hidden="true"><span><i class="bi bi-cpu"></i> IoT</span><span><i class="bi bi-upc-scan"></i> RFID</span><span><i class="bi bi-code-slash"></i> REST APIs</span><span><i class="bi bi-filetype-py"></i> Python</span><span><i class="bi bi-terminal"></i> VS Code</span><span><i class="bi bi-window"></i> Responsive design</span><span><i class="bi bi-git"></i> XAMPP</span></div>
+            </div></div>
+          </div>
 
-                <div class="social-links fs-5 my-2">
-                  <a
-                    href="https://www.linkedin.com/in/gerald-manongdo-197348359/"
-                    target="_blank"
-                    class="me-2">
-                    <i class="bi bi-linkedin"></i>
-                  </a>
-                  <a
-                    href="https://github.com/GeraldManongdo?tab=overview&from=2025-09-01&to=2025-09-08"
-                    target="_blank"
-                    class="me-2">
-                  <i class="bi bi-github"></i>
-                  </a>
-                  <a
-                    href="https://www.facebook.com/geraldmanongdo.912"
-                    target="_blank"
-                    class="me-2">
-                    <i class="bi bi-facebook"></i></a>
-                  <a
-                    href="https://github.com/GeraldManongdo?tab=overview&from=2025-09-01&to=2025-09-08"
-                    target="_blank"
-                    class="me-2">
-                    <i class="bi bi-instagram"></i>
-                  </a>
-                </div>
+        <section
+          id="services"
+          class="section services-section"
+          aria-labelledby="services-title"
+        >
+          <div class="section-heading">
+            <p class="eyebrow">Services</p>
+            <h2 id="services-title">Digital solutions for real-world needs.</h2>
+          </div>
+          <div class="service-list services-grid">
+            <article class="service-row">
+              <i class="bi bi-diagram-3" aria-hidden="true"></i>
+              <div>
+                <h3>Websites &amp; business systems</h3>
+                <p>
+                  Responsive websites, web applications, dashboards, and custom tools for records, transactions, inventory, and reporting.
+                </p>
               </div>
-              <ul class="ps-0 lh-lg" style="font-size: 13px; list-style: none">
-                <li class="list-group-item d-flex align-items-center gap-2">
-                  <i class="bi bi-calendar-event"></i>
-                  <span>September, 2005</span>
+            </article>
+            <article class="service-row">
+              <i class="bi bi-phone" aria-hidden="true"></i>
+              <div>
+                <h3>Mobile app development</h3>
+                <p>
+                  Mobile-first experiences and app prototypes that make essential services and system features easy to use on the go.
+                </p>
+              </div>
+            </article>
+            <article class="service-row">
+              <i class="bi bi-cpu" aria-hidden="true"></i>
+              <div>
+                <h3>IoT &amp; connected solutions</h3>
+                <p>
+                  Connect sensors, devices, and software to prototype practical monitoring, alerts, and data collection workflows.
+                </p>
+              </div>
+            </article>
+            <article class="service-row">
+              <i class="bi bi-search" aria-hidden="true"></i>
+              <div>
+                <h3>SEO &amp; website optimization</h3>
+                <p>
+                  Improve technical foundations with search-friendly structure, metadata, accessibility, performance, and clear page content.
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects" class="section" aria-labelledby="projects-title">
+          <div class="section-heading">
+            <p class="eyebrow">Selected projects</p>
+            <h2 id="projects-title">Selected work</h2>
+          </div>
+          <p class="text-body-secondary mb-4">
+            A selection of working applications, system prototypes, and concepts. Each project is clearly labeled by its current stage.
+          </p>
+          <div
+            id="filters"
+            class="d-flex flex-wrap gap-2 mb-4"
+            role="group"
+            aria-label="Filter projects by category"
+          ></div>
+          <div
+            id="project-grid"
+            class="row g-4"
+            aria-live="polite"
+            aria-busy="true"
+          >
+            <div class="col-md-6 skeleton-card" aria-hidden="true">
+              <div class="skeleton-thumb"></div>
+              <div class="skeleton-copy">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div
+              class="col-md-6 skeleton-card d-none d-md-block"
+              aria-hidden="true"
+            >
+              <div class="skeleton-thumb"></div>
+              <div class="skeleton-copy">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section
+          id="about"
+          class="section about-section"
+          aria-labelledby="about-title"
+        >
+          <div class="section-heading">
+            <p class="eyebrow">A little about me</p>
+            <h2 id="about-title">A hands-on partner for building useful systems.</h2>
+          </div>
+          <div class="row g-5">
+            <div class="col-lg-7">
+              <p>
+                Confratus is an independent IT solutions studio focused on turning complicated processes into straightforward digital tools. We work directly with each client, keep decisions clear, and build around the way their people actually work.
+              </p>
+              <p class="mb-0">
+                From database-backed management systems to connected-device concepts, we bring together interface design, application logic, and structured data to make ideas usable.
+              </p>
+            </div>
+            <div class="col-lg-5">
+              <div class="about-facts">
+                <p>
+                  <span>01 / Approach</span> Direct, collaborative, and
+                  practical.
+                </p>
+                <p>
+                  <span>02 / Focus</span> Thoughtful websites for real people.
+                </p>
+                <p><span>03 / Based</span> Philippines · Working remotely</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="approach" class="section approach-section" aria-labelledby="approach-title">
+          <div class="section-heading"><p class="eyebrow">Design thinking · five stages</p><h2 id="approach-title">Thoughtful at every step.</h2></div>
+          <div class="service-list">
+            <article class="service-row"><span class="service-number">01</span><div><h3>Empathize</h3><p>Learn about the people, tasks, and frustrations behind the problem through focused conversations and observation.</p></div><i class="bi bi-people" aria-hidden="true"></i></article>
+            <article class="service-row"><span class="service-number">02</span><div><h3>Define</h3><p>Turn what we learn into a clear problem statement, user needs, and outcomes the system should achieve.</p></div><i class="bi bi-bullseye" aria-hidden="true"></i></article>
+            <article class="service-row"><span class="service-number">03</span><div><h3>Ideate</h3><p>Explore workflows and solution ideas, then choose an approach that fits the users and real project constraints.</p></div><i class="bi bi-lightbulb" aria-hidden="true"></i></article>
+            <article class="service-row"><span class="service-number">04</span><div><h3>Prototype</h3><p>Make the concept tangible with interface layouts and a working system prototype that people can review.</p></div><i class="bi bi-window" aria-hidden="true"></i></article>
+            <article class="service-row"><span class="service-number">05</span><div><h3>Test and refine</h3><p>Gather feedback, check the important flows, and improve the solution before and after release.</p></div><i class="bi bi-arrow-repeat" aria-hidden="true"></i></article>
+          </div>
+        </section>
+
+        <section
+          id="contact"
+          class="section contact-section"
+          aria-labelledby="contact-title"
+        >
+          <div class="section-heading">
+            <p class="eyebrow">Ready to build something useful?</p>
+            <h2 id="contact-title">Let’s talk about your system.</h2>
+          </div>
+          <p class="text-body-secondary mb-4">
+            Share the problem you want to solve. I’ll help you shape it into a clear, practical plan for a digital system.
+          </p>
+          <div class="row g-5">
+            <div class="col-lg-5">
+              <ul class="list-unstyled contact-list">
+                <li class="js-email-row">
+                  <i class="bi bi-envelope"></i
+                  ><a class="js-email-link" href="#"
+                    ><span class="js-email-text"></span
+                  ></a>
                 </li>
-                <li class="list-group-item d-flex align-items-center gap-2">
-                  <i class="bi bi-geo-alt"></i>
-                  <span>Quezon City, Philippines</span>
+                <li>
+                  <i class="bi bi-github"></i
+                  ><a class="js-github" href="#" target="_blank" rel="noopener"
+                    >GitHub</a
+                  >
                 </li>
-                <li class="list-group-item d-flex align-items-center gap-2">
-                  <i class="bi bi-envelope"></i>
-                  <span>geraldmanongdo912@gmail.com</span>
+                <li class="js-facebook-row" hidden>
+                  <i class="bi bi-facebook"></i
+                  ><a
+                    class="js-facebook"
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                    >Facebook</a
+                  >
                 </li>
-                <li class="list-group-item d-flex align-items-center gap-2">
-                  <i class="bi bi-telephone"></i>
-                  <span>+63956214010</span>
+                <li class="js-linkedin-row" hidden>
+                  <i class="bi bi-linkedin"></i
+                  ><a
+                    class="js-linkedin"
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                    >LinkedIn</a
+                  >
+                </li>
+                <li class="js-instagram-row" hidden>
+                  <i class="bi bi-instagram"></i
+                  ><a
+                    class="js-instagram"
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                    >Instagram</a
+                  >
+                </li>
+                <li class="js-location-row" hidden>
+                  <i class="bi bi-geo-alt"></i><span class="js-location"></span>
                 </li>
               </ul>
-              <a
-                href="files/Gerald Manongdo Resume.pdf"
-                download
-                class="btn btn-primary w-100"
-                target="_blank"
-              >
-                <i class="bi bi-download me-2"></i> Download CV
-              </a>
             </div>
-          </div>
-        </article>
-
-        <!-- Second Column -->
-        <article class="col-md-8 col-lg-9">
-          <div class="p-3 bg-body-tertiary border rounded">
-            <nav class="navbar bg-body-tertiary">
-              <div class="container-fluid d-flex flex-wrap align-items-center">
-                <!-- Switch Container -->
-                <div class="order-1 p-2">
-                  <div class="form-check form-switch">
-                    <input
-                      class="form-check-input"
-                      type="checkbox"
-                      role="switch"
-                      id="switchCheckDefault"
+            <div class="col-lg-7">
+              <form id="contact-form" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="f-name" class="form-label">Name</label
+                    ><input
+                      id="f-name"
+                      name="name"
+                      class="form-control"
+                      required
+                      autocomplete="name"
                     />
+                    <div class="invalid-feedback">Enter your name.</div>
                   </div>
-                </div>
-
-                <!-- Collapse Container -->
-                <div class="order-3 order-lg-2 w-100 w-lg-25 p-2">
+                  <div class="col-md-6">
+                    <label for="f-email" class="form-label">Email</label
+                    ><input
+                      id="f-email"
+                      name="email"
+                      type="email"
+                      class="form-control"
+                      required
+                      autocomplete="email"
+                    />
+                    <div class="invalid-feedback">
+                      Enter a valid email address.
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <label for="f-subject" class="form-label">Subject</label
+                    ><input
+                      id="f-subject"
+                      name="subject"
+                      class="form-control"
+                      required
+                    />
+                    <div class="invalid-feedback">Enter a subject.</div>
+                  </div>
+                  <div class="col-12">
+                    <label for="f-message" class="form-label">Message</label
+                    ><textarea
+                      id="f-message"
+                      name="message"
+                      rows="5"
+                      class="form-control"
+                      required
+                      minlength="10"
+                    ></textarea>
+                    <div class="invalid-feedback">
+                      Write at least 10 characters.
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-primary" type="submit" id="send-btn">
+                      <span
+                        class="spinner-border spinner-border-sm me-2 d-none"
+                        aria-hidden="true"
+                      ></span
+                      ><span>Send message</span>
+                    </button>
+                  </div>
                   <div
-                    class="collapse navbar-collapse slide-rl"
-                    id="navbarNavAltMarkup"
-                  >
-                    <div
-                      class="navbar-nav ms-auto nav-pills d-flex flex-lg-row flex-column gap-4 d-flex justify-content-center"
-                    >
-                      <a class="nav-link active px-4 py-2" data-target="home"
-                        >Home</a
-                      >
-                      <a class="nav-link px-4 py-2" data-target="projects"
-                        >Projects</a
-                      >
-                      <a class="nav-link px-4 py-2" data-target="blogs"
-                        >Blogs</a
-                      >
-                      <a class="nav-link px-4 py-2" data-target="contact"
-                        >Contact Me</a
-                      >
-                    </div>
-                  </div>
+                    class="col-12"
+                    id="form-feedback"
+                    role="status"
+                    aria-live="polite"
+                  ></div>
                 </div>
-
-                <!-- Toggler Container -->
-                <div class="order-2 order-lg-3 p-2">
-                  <button
-                    class="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarNavAltMarkup"
-                    aria-controls="navbarNavAltMarkup"
-                    aria-expanded="false"
-                    aria-label="Toggle navigation"
-                  >
-                    <span class="navbar-toggler-icon"></span>
-                  </button>
-                </div>
-              </div>
-            </nav>
-
-            <div class="container p-3">
-              <div id="home" class="page-container">
-                <h2 class="fw-bold">About Me</h2>
-                <p>
-                  Hello! I'm Gerald, a passionate web developer with a knack for
-                  creating dynamic and user-friendly websites. With a strong
-                  foundation in HTML, CSS, and JavaScript, I specialize in
-                  building responsive designs that look great on any device. I
-                  enjoy turning complex problems into simple, beautiful, and
-                  intuitive designs. When I'm not coding, you'll find me
-                  exploring the latest tech trends or working on personal
-                  projects to hone my skills. Let's connect and create something
-                  amazing together!
-                </p>
-                <div class="p-3">
-                  <h2 class="fw-bold">What I'm Doing?</h2>
-                  <div class="container mt-3">
-                    <div class="row g-3">
-                      <div class="col-6">
-                        <div class="card">
-                          <div class="card-body row align-items-center">
-                            <div class="col-sm-2 text-center">
-                              <i class="bi bi-browser-chrome fs-2"></i>
-                            </div>
-                            <div class="col-sm-10">
-                              <p class="card-text">
-                                Creating websites, apps, software, or automations.
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-6">
-                        <div class="card">
-                          <div class="card-body row align-items-center">
-                            <div class="col-sm-2 text-center">
-                              <i class="bi bi-browser-chrome fs-2"></i>
-                            </div>
-                            <div class="col-sm-10">
-                              <p class="card-text">
-                                Making visual content for brands, media, or digital platforms.
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-6">
-                        <div class="card">
-                          <div class="card-body row align-items-center">
-                            <div class="col-sm-2 text-center">
-                              <i class="bi bi-browser-chrome fs-2"></i>
-                            </div>
-                            <div class="col-sm-10">
-                              <p class="card-text">
-                                Creating written content or media for businesses.
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                      <div class="col-6">
-                        <div class="card">
-                          <div class="card-body row align-items-center">
-                            <div class="col-sm-2 text-center">
-                              <i class="bi bi-browser-chrome fs-2"></i>
-                            </div>
-                            <div class="col-sm-10">
-                              <p class="card-text">
-                                Helping businesses grow online and manage their operations.
-                              </p>
-                            </div>
-                          </div>
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div id="projects" class="page-container d-none">
-                <h2>Projects Page</h2>
-                <div class="container d-flex justify-content-center">
-                  <img
-                    src="http://ghchart.rshah.org/GeraldManongdo"
-                    alt="GeraldManongdo's Github chart"
-                    style="max-width: 100%; height: auto"
-                  />
-                </div>
-              </div>
+              </form>
             </div>
           </div>
-        </article>
-      </div>
-    </section>
+        </section>
 
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous"
-    ></script>
-    <script src="script.js"></script>
+        <footer class="site-footer py-4 small text-body-secondary">
+          &copy; <span id="year"></span> Confratus IT Solutions · Independent system design
+          &amp; development.
+        </footer>
+      </div>
+      <button id="to-top" type="button" aria-label="Back to top" title="Back to top" hidden>
+        <i class="bi bi-arrow-up" aria-hidden="true"></i>
+      </button>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/scroll-background.js"></script>
+    <script src="assets/js/scroll-motion.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>AOS.init({ duration: 650, once: false, mirror: true, offset: 45 });</script>
   </body>
 </html>
